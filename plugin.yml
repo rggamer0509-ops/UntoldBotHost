@@ -1,0 +1,15 @@
+name: UntoldBotHost
+version: 0.1.0
+main: com.untoldbothost.UntoldBotHost
+api-version: '26.3'
+author: Untold
+description: Local web manager foundation for hosting Discord bot projects.
+commands:
+  web:
+    description: Manage the UntoldBotHost local web panel.
+    usage: /web <manager|status|close>
+    permission: untoldbothost.admin
+permissions:
+  untoldbothost.admin:
+    description: Allows access to UntoldBotHost management commands.
+    default: op
